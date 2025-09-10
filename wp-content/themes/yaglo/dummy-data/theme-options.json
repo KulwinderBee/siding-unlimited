@@ -1,0 +1,20 @@
+{
+    "yaglo_options_blog_sidebar": "right",
+    "yaglo_options_blog_single_sidebar": "right",
+    "yaglo_options_single_product_gallery_layout": "vertical",
+    "yaglo_options_instructor_settings": {
+        "plural_name": "Instructors",
+        "singular_name": "Instructor",
+        "slug": "instructors",
+        "slug_cat": "instructor-cat",
+        "posts_per_page": "6"
+    },
+    "yaglo_options_class_settings": {
+        "plural_name": "Classes",
+        "singular_name": "Class",
+        "slug": "classes",
+        "slug_cat": "class-cat",
+        "posts_per_page": "9",
+        "layout": ""
+    }
+}

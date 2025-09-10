@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Events</title>
+    <meta charset="utf-8">
+    <meta name="description"
+        content="At Beesolver Technology, we provide expert solutions in web development, mobile applications, cybersecurity, and networking. Serving the IT industry, our flexible timing and healthy, friendly working environment ensure quality results.">
+    <meta name="keywords"
+        content="Beesolver Technology | Web Development, Mobile Apps, Cybersecurity & Networking Solutions">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"> -->
+    <meta name="viewport"
+        content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height" />
+    <link rel="icon" type="image/x-icon" href="images/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon//apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon//favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon//favicon-16x16.png">
+    <!-- <link rel="manifest" href="images/favicon//site.webmanifest">
+    <link rel="mask-icon" href="images/favicon//safari-pinned-tab.svg" color="#5bbad5"> -->
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="theme-color" content="#ffffff">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/bootstrap-grid.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" href="css/beesvgcss.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" type="text/css" href="css/responsive.css">
+    <!-- Font Family CSS -->
+    <link rel="stylesheet" type="text/css" href="css/font-family.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" type="text/css" href="https://pro.fontawesome.com/releases/v5.12.0/css/all.css">
+    <!-- Slick Slider CDN -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.css">
+    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"> -->
+    <link href="https://cdn.jsdelivr.net/lightgallery/1.3.9/css/lightgallery.min.css" rel="stylesheet">
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet"
+        id="bootstrap-css">
+    <!------ Include the above in your HEAD tag ---------->
+    <style>
+        .lg-toolbar.lg-group span,
+        .lg-toolbar.lg-group a,
+        .lg-thumb-outer.lg-grab {
+            display: none;
+        }
+
+        .lg-toolbar.lg-group span.lg-close.lg-icon {
+            display: block;
+        }
+
+        .lg-sub-html,
+        .lg-toolbar {
+            background-color: transparent;
+        }
+
+        div#lg-counter span {
+            display: inline-block;
+        }
+
+
+
+        ul#lightgallery li {
+            margin-bottom: 2.7%;
+        }
+
+        #lightgallery li a img {
+            border: 2px solid #888;
+        }
+
+
+/************* Lightbox gallery CSS ****************/
+.eventDetails .gallery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .eventDetails .gallery-item img {
+            width: 100px;
+            height: 100px;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .eventDetails .gallery-item img:hover {
+            transform: scale(1.1);
+        }
+        .eventDetails .lightbox {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+        .eventDetails .lightbox.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .eventDetails .lightbox img {
+            max-width: 80%;
+            max-height: 80%;
+            transform: scale(0.8);
+            transition: transform 0.3s ease;
+        }
+        .eventDetails .lightbox.active img {
+            transform: scale(1);
+        }
+        .eventDetails .close-btn {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /************ Backside gallery **************/
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1000px;
+            margin: auto;
+            transition: .5s;
+        }
+        .gallery-item {
+            cursor: pointer;
+        }
+        .gallery-item img {
+    width: 100%;
+    height: 250px;
+    display: block;
+    border-radius: 5px;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+    transition: .5s;
+}
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            justify-content: center;
+            align-items: center;
+            transition: .5s;
+        }
+        .lightbox img {
+            max-width: 90%;
+            max-height: 65vh;
+            border-radius: 5px;
+            transition: .5s;
+        }
+        #eventDetailsContainer .close-btn {
+    position: absolute;
+    top: 0px;
+    right: 40px;
+    font-size: 75px;
+    color: #f2d83b;
+    cursor: pointer;
+    transition: .5s;
+    padding: 0px;
+    font-weight: 600;
+}
+
+        /*********** Event block **************/
+        #eventContainer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            padding: 20px;
+        }
+        #eventContainer .thumbnail1{
+            background: url(https://www.beesolvertechnology.com/images/events/blood-donation-event1.jpg);
+        }
+        #eventContainer .thumbnail2{
+            background: url(https://www.beesolvertechnology.com/images/events/tiecon-event2.jpg);
+        }
+        /* #eventContainer .thumbnail3{
+            background: rgb(255, 204, 0);
+        } */
+
+        #eventContainer .common-event-thumb:hover {
+    filter: contrast(0.5);
+    transition: .5s;
+}
+        #eventContainer .common-event-thumb {
+    width: 400px;
+    position: relative;
+    transition: .5s;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+        #eventContainer .thumbnail:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 8px 12px rgba(0, 0, 0, 0.2);
+        }
+        .eventDetails {
+            display: none;
+            padding: 20px;
+            background: white;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            max-width: 70%;
+            margin: 20px auto;
+            transform: scale(0.8);
+            opacity: 0;
+            transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+            position: relative;
+        }
+        .eventDetails.show {
+            transform: scale(1);
+            opacity: 1;
+        }
+        .back-button {
+            margin-bottom: 40px;
+            padding: 10px 15px;
+            background-color: #000;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .back-button:hover {
+            background-color: rgba(233,186,30,1);
+            color: #000;
+        }
+        .event-main-titles {
+    position: absolute;
+    top: 106%;
+}
+#event-section-main {
+    margin: 5rem 0px 8rem;
+}
+    </style>
+</head>
+
+<body class="wrapper gallery-page" id="shadow-header">
+    <!-- Start Loader-->
+    <div id="loadingDiv" class="loader" id="loading"><img loading="lazy" src="images/loader.gif" alt="loader"></div>
+    <!-- Ends Loader-->
+    <!-- Main Menu Start Here -->
+    <div class="main-menu">
+        <header class="container-fluid">
+            <div class="header-wrapper">
+                <div class="logo gallery">
+                    <a href="http://www.beesolvertechnology.com/"><img loading="lazy" src="./images/logo.svg" alt="logo"
+                            style="width:190px;height:49px;"></a>
+                </div>
+            </div>
+        </header>
+        <input class="menu-icon" type="checkbox" id="menu-icon" name="menu-icon" />
+        <label for="menu-icon" class="menustyle">
+            <span class="words m"><b>M</b></span>
+            <span class="words e"><b>E</b></span>
+            <span class="words n"><b>N</b></span>
+            <span class="words u"><b>U</b></span>
+        </label>
+        <nav class="nav">
+            <div class="logo-menu">
+                <a href="http://www.beesolvertechnology.com/"><img loading="lazy" src="./images/logo.svg" alt="logo"
+                        style="width:190px;height:49px;"></a>
+            </div>
+            <div class="pageswap">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class=" menu-items">
+                <li><a id="home" href="https://www.beesolvertechnology.com/">Home</a></li>
+                <li><a id="about" href="https://www.beesolvertechnology.com/#contentabout">About Us</a></li>
+                <li><a id="services" href="https://www.beesolvertechnology.com/#services_section">Services</a></li>
+                <li><a id="portfolio" href="https://www.beesolvertechnology.com/#portfolio_Section">Portfolio</a></li>
+                <li><a id="gallery" href="https://www.beesolvertechnology.com/gallery.html">Gallery</a></li>
+                <li><a id="careers" href="https://www.beesolvertechnology.com/careers.html">Careers</a></li>
+                <li><a id="blog" href="/blog/">Blog</a></li>
+                <li><a id="contact" href="https://www.beesolvertechnology.com/#contact_section">Contact</a></li>
+                <li><a href="https://www.beesolvertechnology.com/grievance-redressal.php">Grievance Redressal</a></li>
+                <li><a id="events" href="https://www.beesolvertechnology.com/events.html">Events</a></li>
+            </ul>
+            <div class="followus-menu">
+                <ul>
+                    <li><a href="https://www.facebook.com/beesolvermohali/" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="https://www.linkedin.com/company/beesolvertechnology-pvt-ltd/" target="_blank"><i
+                                class="fab fa-linkedin-in"></i></a></li>
+                    <li><a target="_blank" href="https://www.youtube.com/@BeeSolverTechnologyPvtltd"><i
+                                class="fab fa-youtube"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+    <!-- Main Banner Start -->
+    <div id="butter">
+        <!--Starts Portfolio section  -->
+        <section id="gallery_page" class=" inline-photo show-on-scroll">
+            <div class="gallerbanner">
+                <div class="container">
+                    <div class="gallerytext">
+                        <h1>Events<span class="period">.</span></h1>
+                    </div>
+                </div>
+            </div>
+            <!-- <div class="container gall">
+
+
+                <div class="grid-container gallery">
+                    <div class="grid-item item1">
+                        <img loading="lazy" src="images/blodddonation.png" alt="Blood Donation" style="width:620px">
+                    </div>
+
+                </div>
+            </div> -->
+
+            <div id="event-section-main">
+                <div id="eventContainer">
+                    <div class="thumbnail1 common-event-thumb" onclick="showEvent(1)"><h3 class="event-main-titles">Blood Donation Camp</h3></div>
+                    <div class="thumbnail2 common-event-thumb" onclick="showEvent(2)"><h3 class="event-main-titles">TiECON 2025</h3></div>
+                    <!-- <div class="thumbnail3 common-event-thumb" onclick="showEvent(3)"><h3 class="event-main-titles">Coming Soon</h3></div> -->
+                </div>
+
+                <div id="eventDetailsContainer">
+                    <div class="eventDetails" id="event1">
+                        <button class="back-button" onclick="showThumbnails()"><i class="fas fa-arrow-left"></i> Back</button>
+                        <div class="gallery-container">
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd1.jpg" alt="Image 1" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd2.jpg" alt="Image 2" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd3.jpg" alt="Image 3" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd4.jpg" alt="Image 4" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd5.jpg" alt="Image 5" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd6.jpg" alt="Image 6" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd7.jpg" alt="Image 7" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd8.jpg" alt="Image 8" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd9.jpg" alt="Image 8" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/donation/bd10.jpg" alt="Image 8" onclick="openLightbox(this)"></div>
+                        </div>
+                        <div class="lightbox" id="lightbox">
+                            <span class="close-btn" onclick="closeLightbox()">&times;</span>
+                            <img id="lightbox-img" src="" alt="">
+                        </div>
+                    </div>
+                    <div class="eventDetails" id="event2">
+                        <button class="back-button" onclick="showThumbnails()"><i class="fas fa-arrow-left"></i> Back</button>
+                        <div class="gallery-container">
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev1.jpg" alt="Image 1" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev2.jpg" alt="Image 2" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev3.jpg" alt="Image 3" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev4.jpg" alt="Image 4" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev5.jpg" alt="Image 5" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev6.jpg" alt="Image 6" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev7.jpg" alt="Image 7" onclick="openLightbox(this)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 8" onclick="openLightbox(this)"></div>
+                        </div>
+                        <div class="lightbox" id="lightbox">
+                            <span class="close-btn" onclick="closeLightbox()">&times;</span>
+                            <img id="lightbox-img" src="" alt="">
+                        </div>
+                    </div>
+
+                    <!--
+                    <div class="eventDetails" id="event3">
+                        <button class="back-button" onclick="showThumbnails()">Back</button>
+                        <div class="gallery-container">
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 1" onclick="openLightbox(0)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 2" onclick="openLightbox(1)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 3" onclick="openLightbox(2)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 4" onclick="openLightbox(3)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 5" onclick="openLightbox(4)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 6" onclick="openLightbox(5)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 7" onclick="openLightbox(6)"></div>
+                            <div class="gallery-item"><img src="https://www.beesolvertechnology.com/images/events/tiecon/ev8.jpg" alt="Image 8" onclick="openLightbox(7)"></div>
+                            <h3>Coming Soon</h3>
+                        </div>
+                    </div>
+-->
+                </div>
+            </div>
+
+            <div class="container" style="margin-top:40px;">
+                <h2 class="text-center">Press Release</h2>
+                <div class="demo-gallery mt-4">
+
+                    <ul id="lightgallery" class="list-unstyled row">
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-1.jpeg"
+                            data-src="images/events/events-full-6.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-1.jpg">
+                            </a>
+                        </li>
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-2.jpeg"
+                            data-src="images/events/events-full-2.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-2.jpg">
+                            </a>
+                        </li>
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-3.jpeg"
+                            data-src="images/events/events-full-3.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-3.jpg">
+                            </a>
+                        </li>
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-4.jpeg"
+                            data-src="images/events/events-full-4.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-4.jpg">
+                            </a>
+                        </li>
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-5.jpeg"
+                            data-src="images/events/events-full-5.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-5.jpg">
+                            </a>
+                        </li>
+                        <li class="col-xs-6 col-sm-4 col-md-4" data-responsive="images/events/events-full-6.jpeg"
+                            data-src="images/events/events-full-6.jpeg">
+                            <a href="">
+                                <img loading="lazy" class="img-responsive lazy" src="images/events/events-6.jpg">
+                            </a>
+                        </li>
+
+
+                    </ul>
+
+                </div>
+
+
+
+            </div>
+            <style>
+                .demo-gallery {
+                    min-height: 700px;
+                }
+            </style>
+        </section>
+        <!--Ends Portfolio section  -->
+        <!-- Starts Footer Section -->
+        <footer id="contact_section" class="inline-photo show-on-scroll">
+            <section class="footer-map-section">
+                <div class="container-footer">
+                    <div class="row">
+                        <div class="col-lg-7">
+                            <div class="mapouter">
+                                <div class="gmap_canvas">
+                                    <iframe aria-label="Office-location" width="100%" height="500" id="gmap_canvas"
+                                        src="https://maps.google.com/maps?q=beesolvertechnology&t=&z=19&ie=UTF8&iwloc=&output=embed"
+                                        frameborder="0" scrolling="no" marginheight="0" marginwidth="0"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-5  bg-black clr-white">
+                            <div class="address-block">
+                                <div class="contactus">
+                                    <h4 class="clr-yellow">Contact Us</h4>
+                                    <p><i class="fas fa-envelope"></i><a
+                                            href="mailto:info@beesolvertechnology.com">info@beesolvertechnology.com</a>
+                                    </p>
+                                    <p><i class="fas fa-phone-alt"></i><a href="tel:+1725034932">0172-5034932</a></p>
+                                    <p class="address"><i class="fas fa-map-marker-alt"></i>A-40, Quarkcity SEZ, Phase
+                                        8A<br>
+                                        Ind. Area, Mohali, Punjab India</p>
+                                </div>
+                                <div class="followus">
+                                    <h4 class="clr-yellow">Follow Us</h4>
+                                    <ul class="social-icons">
+                                        <li><a target="_blank" href="https://www.facebook.com/beesolvermohali/"><i
+                                                    class="fab fa-facebook-f"></i></a></li>
+                                        <li><a target="_blank"
+                                                href="https://www.linkedin.com/company/beesolvertechnology-pvt-ltd/"><i
+                                                    class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a target="_blank"
+                                                href="https://www.youtube.com/@BeeSolverTechnologyPvtltd"><i
+                                                    class="fab fa-youtube"></i></a></li>
+                                    </ul>
+                                    <div class="copyright">&copy; 2025 BeeSolver Technology Pvt Ltd. All rights
+                                        reserved.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </footer>
+        <!-- Ends Footer Section -->
+    </div>
+    <!-- Starts Back to top -->
+    <a href="" class="scrollup">
+        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 53.28 63.6">
+            <defs>
+                <clipPath id="clip-path">
+                    <rect class="cls-2" x="27.03" y="-8.15" width="18.68" height="48.09" />
+                </clipPath>
+                <clipPath id="clip-path-2">
+                    <rect class="cls-2" x="30.3" y="-8.96" width="12.14" height="49.7"
+                        transform="translate(-1.39 3.67) rotate(-5.67)" />
+                </clipPath>
+                <clipPath id="clip-path-3" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M12.86,23.56a25.18,25.18,0,0,0-5.38,4.87l3.54,4a19.66,19.66,0,0,1,3.36-3.46,23.64,23.64,0,0,1-1.52-5.37" />
+                </clipPath>
+                <clipPath id="clip-path-4" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="7.47" y="23.55" width="6.9" height="8.83" />
+                </clipPath>
+                <clipPath id="clip-path-6" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M38.73,28.93a19.31,19.31,0,0,1,3.36,3.46l3.54-4a24.71,24.71,0,0,0-5.38-4.87,23.64,23.64,0,0,1-1.52,5.37" />
+                </clipPath>
+                <clipPath id="clip-path-7" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="38.72" y="23.55" width="6.9" height="8.83" />
+                </clipPath>
+                <clipPath id="clip-path-9" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M13.76,11.2A36,36,0,0,0,0,20.62l4.12,4.62a29.64,29.64,0,0,1,8.48-6.77,28.3,28.3,0,0,1,1.16-7.27" />
+                </clipPath>
+                <clipPath id="clip-path-10" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="-0.01" y="11.19" width="13.76" height="14.04" />
+                </clipPath>
+                <clipPath id="clip-path-12" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M40.52,18.47A29.64,29.64,0,0,1,49,25.24l4.12-4.62A36,36,0,0,0,39.35,11.2a28.73,28.73,0,0,1,1.17,7.27" />
+                </clipPath>
+                <clipPath id="clip-path-13" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="39.34" y="11.19" width="13.76" height="14.04" />
+                </clipPath>
+                <clipPath id="clip-path-15" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M13.76,11.2c4.58-14.93,21-14.93,25.59,0a35.86,35.86,0,0,0-25.59,0m-.9,12.36a23.91,23.91,0,0,1-.29-3.71q0-.71,0-1.38a29.74,29.74,0,0,1,27.92,0c0,.45,0,.91,0,1.38a23.91,23.91,0,0,1-.29,3.71,24.72,24.72,0,0,0-27.39,0Zm3.58,9.26a24.5,24.5,0,0,1-2.06-3.89,19.46,19.46,0,0,1,24.35,0,23.71,23.71,0,0,1-2.06,3.89,15.58,15.58,0,0,0-20.23,0ZM23,39.63a25.86,25.86,0,0,1-3.43-2.91,10.59,10.59,0,0,1,14,0,25.86,25.86,0,0,1-3.43,2.91,4.17,4.17,0,0,0-7.09,0Z" />
+                </clipPath>
+                <clipPath id="clip-path-16" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="12.56" y="-3.74" width="27.97" height="43.36" />
+                </clipPath>
+                <clipPath id="clip-path-18" transform="translate(0.13 3.79)">
+                    <path class="cls-5"
+                        d="M26.56,41.74a25.19,25.19,0,0,1-2.39-1.33,2.78,2.78,0,0,1,4.78,0,26.48,26.48,0,0,1-2.39,1.33" />
+                </clipPath>
+                <clipPath id="clip-path-19" transform="translate(0.13 3.79)">
+                    <rect class="cls-2" x="24.15" y="39.04" width="4.78" height="2.69" />
+                </clipPath>
+                <mask id="mask" x="22.44" y="-6.2" width="28.14" height="51.77" maskUnits="userSpaceOnUse">
+                    <g transform="translate(0.13 3.79)">
+                        <g class="cls-1">
+                            <rect class="cls-3" x="41.19" y="-9.78" width="6.82" height="49.7"
+                                transform="translate(-1.27 4.49) rotate(-5.68)" />
+                            <rect x="24.74" y="-8.14" width="6.82" height="49.7"
+                                transform="translate(-1.51 2.86) rotate(-5.67)" />
+                            <g class="cls-4">
+                                <image width="256" height="1" transform="matrix(-0.05, 0, -4.92, -49.46, 44.87, 40.02)"
+                                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAABCAYAAAAxWXB3AAAACXBIWXMAAAsSAAALEgHS3X78AAAAMUlEQVQ4T2P8DwEMuPC/f/9wytFanhK9tJanRC895BkYGPDKDwV1xKgZ7OqIUTOQ6gCqZdQfeP/MnQAAAABJRU5ErkJggg==" />
+                            </g>
+                        </g>
+                    </g>
+                </mask>
+            </defs>
+            <g id="Layer_2" class="jetBubbles" data-name="Layer 2">
+                <g id="Layer_1-2" data-name="Layer 1">
+                    <path class="cls-6"
+                        d="M40.47,19.89c0,.77-.1,2.55-.23,3.7a19,19,0,0,1-1.51,5.34,24,24,0,0,1-2.09,3.94,24.8,24.8,0,0,1-3.11,3.85,29.05,29.05,0,0,1-3.43,2.91,10.59,10.59,0,0,1-1.17.78c-.47.27-1.62.86-1.89,1.05l-.14.09a.9.9,0,0,1-.32.13.48.48,0,0,1-.34-.11c-.62-.4-1.3-.7-1.93-1.08l-.14-.08s-.47-.29-1-.64a28.78,28.78,0,0,1-3.59-3c-.62-.65-1.13-1.26-1.45-1.66A26.22,26.22,0,0,1,16.55,33a22.55,22.55,0,0,1-2.17-4,18.53,18.53,0,0,1-1.52-5.37c-.07-.72-.17-2.25-.22-3.67,0-.73,0-1.1,0-1.42a24.49,24.49,0,0,1,.56-4.86c.29-1.4.61-2.44.66-2.59C14.58,8.61,19,.52,26.55.51S38.33,8.27,39.32,11.1a26.61,26.61,0,0,1,1.19,7.41C40.51,18.64,40.5,19.19,40.47,19.89Z"
+                        transform="translate(0.13 3.79)" />
+                    <g class="cls-7">
+                        <g class="cls-8">
+                            <g class="cls-8">
+                                <image width="30" height="38" transform="translate(7.44 27.12) scale(0.24)"
+                                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAmCAYAAADTGStiAAAACXBIWXMAAC4jAAAuIwF4pT92AAAEKUlEQVRYR6WWa67sNgyDP8oBeve/sxbdQ0+7hmOpPyTZTiYX6COAx3k4okjRyuiPr6/4+voLSTVAMsyEmd2GpNdzk5AJkx1xBBICEBAQ+cOPH79wfX39ya+//b4Dmhg2uK7BdV2Mca3zvK7zMRg9D2OMi3ENhhlmA7MjgToigogAwQXQzyQQumXdzPd1M2wlhFmBF+gYh1IVPArY3TEZV+rAzkzcgF9HBbRT7gN0jMEY40gYIgp4TmRKxg2eNRG7MFsmewHPcytZty8aeJjlumYbvmJd0pa6sBNSPQ6j9Oi01r0G3wqk9AMbmWC4M+dW99qAja7HuN+txUvCZ4JdAsmwYVzjQibcneAbD78DP49TCZ0XvKWzmfSLnUyz/w5WQsDPgdMMfX5ckA7dZznaPP1ibx13X7NHEOEEB3BEIJQvc44DovfhCrzdmuCB15AHc06IQBIewZxOeK67+uVDyQLZQdd4SWIzC8yK2ZwrXngGj0jQ6Q4RzXhpSqhl3YyfIOFOmG0J3ZA57mmw707QArf2QCaX64PrDA6CN6YPUDdbklo47o5cuLbRvgG5Z+eSoNZnrT0Zt9SJfZfP3bFi1zW0DjAnUwImkpgVq+stdTIscu4p+VXL9uIyWNbMiTglzT24ZgnNiYA5v4kYjJEAZo5kd++s5D3NRUkrZcrBJ+sGNCnNA8n2xqhnx8MQno9LzghWzMU4opwXo+Rus+RsZrj7BpNgTs6j3Z4fh0x2d8QNHO5lrsUyZVaAeyDFAp7zHmgHrLARjAiijLd6+qPGXba1j09TRQh0SiykeSPYzaEiEmMk2whU79lLcgEJvEwVLbkToXXtkV+VzfbOYNRsJfH5p6FZA7v5RO6Ma2VSLLvW7oaZ45NyLT89tlJbpbV/X9aW1J8sY+3FLfmTKZS09eHv/d6APb8ydudKJ3JnuWYwDDfAvV6EMXaQHu36lnrC3dVV3wXMejnzWiwDjBPciVmbns34lLjBf+b+F1d/ssQgVnP3dW9OL4XAzG+GehrrDRhurmYZ6wRyK0BiJ6Rg+t52HoG9sO0dcCi9wG+M8Q0kcQMXWrJnUEp6IQ/chHm23O7PT+AN3jVeElTHIpMw2+AY5PfcMRMRWuwDoSlc/QnMRBP3czsRZ68OgK7zBpfuEgc67gf5xy0wE4SYyq8bAGKfn7jVpI7/XJ/gWd9PiRUqOes7fHS2oL9yZc4Te+2c2MBP8BPELBvIh8QrgTRaKnu6udvG/fgAzptpNmmDdCKnxFnD3vdUXRNMahIvNX5jfHscR981fzCch2sL8EiC6Pr+C8bPBWl/pZFeJO4SQMvLvdYfMf8B8Llw/6PgIwEWiNY77zJTz/8BcB/dZ3dnYrNSJpEJNOD/ZPw8dgKwa7yTyPZbkj9K3Jf/CbiPbn/3JHJu5u/WSuC/AcukTfSK4vvIAAAAAElFTkSuQmCC" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-9">
+                        <g class="cls-10">
+                            <g class="cls-10">
+                                <image width="30" height="38" transform="translate(38.64 27.12) scale(0.24)"
+                                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAmCAYAAADTGStiAAAACXBIWXMAAC4jAAAuIwF4pT92AAAEC0lEQVRYR6WWy5LdNgxEGyD//0OdXTxemURnAeJBjWYSV1ilq8eVcNAACFL+/vmTHx+/oKpQEYgIRNXPAggEMQiCJEiAZiAJI2FmoFlef3fE9/Pj4xd+/PgLYwyMMTDngOpwR9QdAcSxJMzc+N77OtZaWHG+jo21fuf1tg0aMUUEqprQcMDBoVyOpwH1aGQkSOgYUDK/q8MgUnYEAsgBj6EYQ6Fa4DEGhipE/eUA770TOIY/U9WCiuQRMI+cQsQieJgCnIflpYMVc8xLsdE/ZCpVqDpQzLI+vDgKnPVyaoYQVxxe+aEY6lA9DgQ41JJIpaIO7Cq7Wh9VK+eECcHDszpCtQ6FbQMI0AgVu3IWahCgBg21CT2zZNaD8+d5OT5WVcwxsBjGGyAu+z1qyPO99u/0aeLh85nqYQQJGr38F685CLb5fO6B8zwsn3faLao6gImTr5in2RRo2LaBBZhsGIm9T6NIJ3iaSrHjpm5Zohp81vysrrP39qAQMCVEjr1oHAm208FO1zpAy4iwwctJEJgEWksT7G0RDUTlooOza/m1O0x34BmN63DgSaYrLqVALwCzqt5uZG/D3gu2N8x2Of4KPJGhOxQ5SHB1pAXPhzeVmA4k0sg2gx3V3n9D/XcLwx3uSTOs1gajCFTNVyk0MJjhNHNoOG1twfgMP+k4iklierUW2PPK1l+BaLCuOgz1fO+EpyOXYoPxVj6jUo/VXGXEBCpeaKEYIOwUWYBTaXPkqXibgVZQoCn2+MNXGZHaDDQyT0Ri0d8PhWutvI/Kr8J7KDYz7LVA1RNmvZt8a3s4H0X1dmiHe9V7xXtULL+NlE2SWHu70gPOFesBvqrzqH7CA1p5t9bdwnFzxWuta9dwrVJvoW6KM4/bXOHuxwmxRa/3wkSE+jvwc3wF/gwvaA9xqD/gDVX7BHaxd6jj7AoequP6Ac0p2NR7ce0Fs9iYxfwN1QHF8brm8w12w5nTNyhL/TQjfq8FldrORuNwtT3cb+CmhFG93ueB+h8MZ9yRyfBSCLMA+6YuCsv7FrLAkPAw+qj4o5REKW1Qkpjhnc/Zs/mJM77IMU7PjXMDRlTM+BryuJ4ejlr+IGFUUFLbyFyXMx0YKt9C3h2YZhGWvhssYigOtclPWDlCPlVWyHtNpOJtdpY/gUgYq+XwBjoorgMWkcjl75uQk7HnMgJCDy8jv7wLOslxKlg68Aj5m+IQkjuQCK+IgPAN3qf8nhEfZ7G9AUGAPbe3sQb2fEaYgbuiY5SBgnZHAvimsg8H0yBZXG70Lb/5L/v1DfNnXwNjTBKe+Ahv9Oj86O5c9YsHrOcY/zoy1ECENvIc493KM79+/frq65jAbaRC/FbSMf4c9Bzz+aCM/Q+r/2H8AymMwiPiX5z1AAAAAElFTkSuQmCC" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-11">
+                        <g class="cls-12">
+                            <g class="cls-12">
+                                <image width="58" height="59" transform="translate(0 14.88) scale(0.24)"
+                                    xlink:href="data:image/png;base64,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" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-13">
+                        <g class="cls-14">
+                            <g class="cls-14">
+                                <image width="58" height="59" transform="translate(39.36 14.88) scale(0.24)"
+                                    xlink:href="data:image/png;base64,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" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-15">
+                        <g class="cls-16">
+                            <g class="cls-16">
+                                <image width="118" height="181" transform="translate(12.48) scale(0.24)"
+                                    xlink:href="data:image/png;base64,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" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-17">
+                        <g class="cls-18">
+                            <g class="cls-18">
+                                <image width="21" height="12" transform="translate(24.24 42.72) scale(0.24)"
+                                    xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABUAAAAMCAYAAACNzvbFAAAACXBIWXMAAC4jAAAuIwF4pT92AAABiElEQVQoU2WT0ZHWMAyEv5Wc5AqgCRqgKbqhNmoBjthaHuTM/YBmNFESa72SVvr+7bMlUIDUjv6PH7MB99O1vxWUgYJPX74yHsCIF7AApVHuOLyzwSW8wEtYULXzDUXnD+kDMAKUEIeJwxvYKB5ENVhB3aJuwex3CmJXNjphAw4Tp8nT5FloPKAvTJfwDNYQyoD3vsDeVcFH+Uoa8CrGVcRZzXYUEQZ177yCuo1usURTI8CiajPl6enRDMdl4irG2yKORYxCWXsgatCRzMjNPnEZLyG/Mk0Tw+RRxLnIaxHnYrzdxDFRTsC4Et+DlQMwk4FLxBI1japlskG7n9oDynMxrpu83snrJ5ET1KDr9xvEhUvkCjyCGCbStDZfyn8GoixiFHFM4vzFuH6TR1daNUE/cAUxk7rzJW+395GU5K1Pf3guctzEATH6sCbUKCInEdWqiFYIT9xj26YXZ6+N+LAd95b98+/vIwwbbPU6lHrCFT2UFdSqFvXq7akpvBJXywh3HlbjAH8AuB/bhRLS4zoAAAAASUVORK5CYII=" />
+                            </g>
+                        </g>
+                    </g>
+                    <g class="cls-19">
+                        <path class="cls-20" d="M27.19,39.94,27,39.86l.4-38.24c12.12.27,20.35,28.17-.24,38.32"
+                            transform="translate(0.13 3.79)" />
+                    </g>
+                    <circle class="cls-21" cx="26.07" cy="59.98" r="2.01" />
+                    <path class="cls-22" d="M22.75,57.66q-.29,0,0-17.14l1.07,1.31Q23,57.69,22.75,57.66Z"
+                        transform="translate(0.13 3.79)" />
+                    <path class="cls-22" d="M30.11,56.59q.29,0,0-16.07L29,41.75Q29.84,56.6,30.11,56.59Z"
+                        transform="translate(0.13 3.79)" />
+                    <path class="cls-22"
+                        d="M27,59.81s0-1.29,0-3.31c0-3.38-.1-8.06-.14-13.84H26C26.41,51.05,26.9,59.81,27,59.81Z"
+                        transform="translate(0.13 3.79)" />
+                    <circle class="jetBubble cls-23" cx="13.23" cy="52.49" r="0.4" />
+                    <circle class="jetBubble cls-23" cx="25.07" cy="51.22" r="0.4" />
+                    <circle class="jetBubble cls-23" cx="19.07" cy="62.22" r="0.4" />
+                    <circle class="jetBubble cls-24" cx="21.66" cy="56.37" r="4.01" />
+                    <circle class="jetBubble cls-25" cx="16.88" cy="57.14" r="2.81" />
+                    <circle class="jetBubble cls-23" cx="18.05" cy="58.37" r="2.81" />
+                    <circle class="jetBubble cls-25" cx="22.06" cy="58.37" r="2.81" />
+                    <circle class="jetBubble cls-25" cx="28.45" cy="58.48" r="1.93" />
+                    <circle class="jetBubble cls-24" cx="14.04" cy="59.18" r="2.01" />
+                    <circle class="jetBubble cls-25" cx="25.67" cy="57.17" r="2.41" />
+                    <circle class="jetBubble cls-24" cx="35.59" cy="53.15" r="4.01" />
+                    <circle class="jetBubble cls-25" cx="30.81" cy="53.93" r="2.81" />
+                    <circle class="jetBubble cls-23" cx="31.98" cy="55.16" r="2.81" />
+                    <circle class="jetBubble cls-25" cx="35.99" cy="55.16" r="2.81" />
+                    <circle class="jetBubble cls-25" cx="42.38" cy="55.27" r="1.93" />
+                    <circle class="jetBubble cls-24" cx="27.97" cy="55.96" r="2.01" />
+                    <circle class="jetBubble cls-21" cx="40" cy="56.76" r="2.01" />
+                    <circle class="jetBubble cls-23" cx="32.52" cy="59.99" r="0.4" />
+                    <circle class="jetBubble cls-23" cx="43.21" cy="51.15" r="0.4" />
+                    <circle class="jetBubble cls-25" cx="39.6" cy="53.95" r="2.41" />
+                </g>
+            </g>
+            <g class="speedLines" stroke="#3e3e3e" stroke-width="2" stroke-linejoin="round">
+                <line id="speedLine0" fill="none" stroke-miterlimit="10" x1="252.5" y1="324" x2="252.5" y2="566"></line>
+                <line id="speedLine1" fill="none" stroke-miterlimit="10" x1="299.5" y1="500" x2="299.5" y2="557"></line>
+                <line id="speedLine2" fill="none" stroke-miterlimit="10" x1="347.5" y1="324" x2="347.5" y2="529"></line>
+                <line id="speedLine3" fill="none" stroke-miterlimit="10" x1="74.5" y1="45" x2="74.5" y2="500"></line>
+                <line id="speedLine4" fill="none" stroke-miterlimit="10" x1="544.5" y1="29" x2="544.5" y2="574"></line>
+                <line id="speedLine5" fill="none" stroke-miterlimit="10" x1="415.5" y1="8" x2="415.5" y2="440"></line>
+                <line id="speedLine6" fill="none" stroke-miterlimit="10" x1="165.5" y1="142" x2="165.5" y2="574"></line>
+            </g>
+        </svg>
+    </a>
+
+    <!-- Jquery min js -->
+    <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+    <!-- Bootstrap Bundle with Popper -->
+    <!-- <script type="text/javascript" class="lazy" data-src="js/bootstrap.bundle.min.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <!-- Owl Carousel JS -->
+    <script type="text/javascript" src="js/owl.carousel.min.js"></script>
+    <!-- slick slider JS -->
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick.min.js'></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.isotope/3.0.6/isotope.pkgd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.1.0/jquery.magnific-popup.js"></script>
+    <!-- <script class="lazy" data-src="js/jquery.easeScroll.js"></script> -->
+    <script type="text/javascript" src="js/script.js"></script>
+    <script type="text/javascript" src="js/custom.js"></script>
+    <script type="text/javascript" src="js/butter.js"></script>
+
+
+    <script>
+     function openLightbox(imgElement) {
+    let eventDetails = imgElement.closest('.eventDetails');
+    let lightbox = eventDetails.querySelector('.lightbox');
+    let lightboxImg = eventDetails.querySelector('.lightbox img');
+
+    if (lightbox && lightboxImg) {
+        lightboxImg.src = imgElement.src;
+        lightbox.classList.add('active');
+    } else {
+        console.error("Lightbox elements not found in", eventDetails);
+    }
+}
+
+// Updated function to close lightbox
+function closeLightbox(event) {
+    let lightbox = event.target.closest('.lightbox'); // Find the closest lightbox
+
+    if (lightbox) {
+        lightbox.classList.remove('active');
+    } else {
+        console.error("Lightbox not found.");
+    }
+}
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll(".eventDetails").forEach(eventContainer => {
+        let lightbox = eventContainer.querySelector('.lightbox');
+        let closeBtn = eventContainer.querySelector('.close-btn');
+
+        if (lightbox) {
+            lightbox.addEventListener('click', function (event) {
+                // Prevent closing when clicking the image or close button
+                if (event.target !== lightbox.querySelector('img') && event.target !== closeBtn) {
+                    lightbox.classList.remove('active');
+                }
+            });
+        } else {
+            console.warn("No lightbox found inside", eventContainer);
+        }
+    });
+});
+
+
+    </script>
+    <script>
+         function showEvent(eventId) {
+            document.getElementById('eventContainer').style.display = 'none';
+            document.querySelectorAll('.eventDetails').forEach(event => {
+                event.style.display = 'none';
+                event.classList.remove('show');
+            });
+
+            const selectedEvent = document.getElementById('event' + eventId);
+            if (selectedEvent) {
+                selectedEvent.style.display = 'block';
+                setTimeout(() => {
+                    selectedEvent.classList.add('show');
+                }, 50);
+            }
+        }
+
+        function showThumbnails() {
+            document.querySelectorAll('.eventDetails').forEach(event => {
+                event.classList.remove('show');
+                setTimeout(() => {
+                    event.style.display = 'none';
+                }, 500);
+            });
+            setTimeout(() => {
+                document.getElementById('eventContainer').style.display = 'flex';
+            }, 500);
+        }
+    </script>
+
+
+    <script>
+        history.pushState(null, null, 'http://www.beesolvertechnology.com/gallery.html');
+        window.addEventListener('popstate', function (event) {
+            window.location.assign("http://www.beesolvertechnology.com/gallery.html");
+        });
+
+        var textPath = document.querySelector('#text-path');
+        // var textPathPort = document.querySelector('#text-path-portfolio');
+        function updateTextPathOffset(offset) {
+            textPath.setAttribute('startOffset', offset)
+        }
+        function onScroll() {
+            requestAnimationFrame(function () {
+                updateTextPathOffset(window.scrollY * 1)
+            });
+        }
+        window.addEventListener('scroll', onScroll);
+    </script>
+    <script type="text/javascript">
+        $(document).ready(function () {
+
+            $('.menustyle').on('click', function () {
+                $('.nav').removeClass('default').toggleClass('open');
+                $('.menustyle').addClass('open');
+                if ($('.nav').hasClass('open')) {
+                    $("body").css("overflow-y", "hidden");
+                } else {
+                    $("body").css("overflow-Y", "auto");
+                }
+            });
+
+            $('.menustyle.open').on('click', function () {
+
+            });
+
+
+            $('#myModal').on('hidden.bs.modal', function () {
+                $('#video1')[0].pause();
+            })
+
+
+        });
+
+        document.getElementById("linkscroll").onclick = function () {
+            $('html,body').animate({
+                scrollTop: $("#contentabout").offset().top
+            },
+                'slow');
+        };
+
+        // Starts Menu scroll to section
+        document.getElementById("home").onclick = function () {
+            $('.menustyle').click();
+        };
+        document.getElementById("about").onclick = function () {
+            $('.menustyle').click();
+            $('html,body').animate({ scrollTop: $("#contentabout").offset().top }, 'slow');
+        };
+        document.getElementById("services").onclick = function () {
+            $('.menustyle').click();
+            $('html,body').animate({ scrollTop: $("#services_section").offset().top }, 'slow');
+        };
+        document.getElementById("portfolio").onclick = function () {
+            $('.menustyle').click();
+            $('html,body').animate({ scrollTop: $("#portfolio_Section").offset().top + 120 }, 'slow');
+        };
+
+        document.getElementById("contact").onclick = function () {
+            $('.menustyle').click();
+            $('html,body').animate({ scrollTop: $("#contact_section").offset().top + 700 }, 'slow');
+        };
+    </script>
+    <script>
+        // $(window).load(function() {
+        //   $('#loading').hide();
+        // });
+        $(window).on('load', function () {
+            setTimeout(removeLoader, 1000);
+            setTimeout(afterload, 1000);
+
+            // for disable click on animation
+            setTimeout(() => {
+                $("#particle-canvas").addClass("afterloading");
+                $("body").addClass("afterloadingbody");
+
+                const c = document.querySelector("canvas")
+
+                c.addEventListener('click', e => {
+
+                    if (c.classList.contains('disabled')) { return }
+
+                    e.preventDefault();
+                    e.stopPropagation()
+
+                    return false
+
+                })
+            }, 1200);
+
+
+            //  Starts get in touch popup
+            setTimeout(() => {
+                $(".getintouch-outer").css("display", "block");
+            }, 20000);
+
+        });
+
+        function openpop() {
+            $(".getintouch-outer").css("display", "block");
+        }
+
+
+        $('.close').on('click', function () {
+
+            $(".getintouch-outer").css("display", "none");
+        });
+
+        //  Ends get in touch popup
+
+        var afterload = $('#particle-canvas').addClass("afterload");
+
+        function removeLoader() {
+            $("#loadingDiv").fadeOut(500, function () {
+                // fadeOut complete. Remove the loading div
+                $("#loadingDiv").remove(); //makes page more lightweight
+            });
+        }
+    </script>
+    <script>
+        var options = {
+            wrapperDamper: 0.06,
+            cancelOnTouch: true
+        };
+        butter.init(options);
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <script src="js/lightbox.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.list-unstyled').lightGallery();
+            if ($(window).width() < 768) {
+                $('.demo-gallery .back').on('click', function () {
+                    $(".demo-gallery").removeClass("galleryblock");
+                    $(".grid-container").css("display", "block");
+                });
+            } else {
+                $('.demo-gallery .back').on('click', function () {
+                    $(".demo-gallery").removeClass("galleryblock");
+                    $(".grid-container").css("display", "grid");
+                });
+
+            }
+
+            $('.item1').on('click', function () {
+                //$(".demo-gallery").removeClass("galleryblock");
+                //$(".gallery_one").addClass("galleryblock");
+                //$(".grid-container").css("display", "none");
+            });
+
+        });
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org/",
+  "@type": "WebSite",
+  "name": "BeeSolver",
+  "url": "https://www.beesolvertechnology.com/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "{search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+
+</html>

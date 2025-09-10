@@ -1,0 +1,2531 @@
+@charset "UTF-8";
+@font-face {
+  font-family: "yaglo-icon";
+  src: url("../fonts/icons/yaglo-icon-1.1.1.eot");
+  src: url("../fonts/icons/yaglo-icon-1.1.1.eot?#iefix") format("eot"), url("../fonts/icons/yaglo-icon-1.1.1.woff2") format("woff2"), url("../fonts/icons/yaglo-icon-1.1.1.woff") format("woff"), url("../fonts/icons/yaglo-icon-1.1.1.ttf") format("truetype"), url("../fonts/icons/yaglo-icon-1.1.1.svg#yaglo-icon-1.1.1") format("svg");
+}
+[class*=yaglo-icon-] {
+  font-family: "yaglo-icon";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+.yaglo-icon-360:before {
+  content: "";
+}
+
+.yaglo-icon-add-line:before {
+  content: "";
+}
+
+.yaglo-icon-add-line1:before {
+  content: "";
+}
+
+.yaglo-icon-add-to-cart:before {
+  content: "";
+}
+
+.yaglo-icon-angle-down:before {
+  content: "";
+}
+
+.yaglo-icon-angle-left:before {
+  content: "";
+}
+
+.yaglo-icon-angle-right:before {
+  content: "";
+}
+
+.yaglo-icon-angle-up:before {
+  content: "";
+}
+
+.yaglo-icon-arr-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-circle-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-circle-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-circle-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-circle-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-from-bottom:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-from-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-from-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-from-top:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-square-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-square-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-square-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-square-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-to-bottom:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-to-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-to-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-to-top:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-alt-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-circle-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-circle-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-circle-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-circle-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-from-bottom:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-from-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-from-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-from-top:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-square-down:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-square-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-square-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-square-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-to-bottom:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-to-left:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-to-right:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-to-top:before {
+  content: "";
+}
+
+.yaglo-icon-arrow-up:before {
+  content: "";
+}
+
+.yaglo-icon-arrows-alt-h:before {
+  content: "";
+}
+
+.yaglo-icon-arrows-alt-v:before {
+  content: "";
+}
+
+.yaglo-icon-arrows-alt:before {
+  content: "";
+}
+
+.yaglo-icon-arrows-h:before {
+  content: "";
+}
+
+.yaglo-icon-arrows-v:before {
+  content: "";
+}
+
+.yaglo-icon-arrows:before {
+  content: "";
+}
+
+.yaglo-icon-bag-02:before {
+  content: "";
+}
+
+.yaglo-icon-bow-arrow:before {
+  content: "";
+}
+
+.yaglo-icon-bullseye-arrow:before {
+  content: "";
+}
+
+.yaglo-icon-calendar:before {
+  content: "";
+}
+
+.yaglo-icon-caret-circle-down:before {
+  content: "";
+}
+
+.yaglo-icon-caret-circle-left:before {
+  content: "";
+}
+
+.yaglo-icon-caret-circle-right:before {
+  content: "";
+}
+
+.yaglo-icon-caret-circle-up:before {
+  content: "";
+}
+
+.yaglo-icon-caret-down:before {
+  content: "";
+}
+
+.yaglo-icon-caret-left:before {
+  content: "";
+}
+
+.yaglo-icon-caret-right:before {
+  content: "";
+}
+
+.yaglo-icon-caret-square-down:before {
+  content: "";
+}
+
+.yaglo-icon-caret-square-left:before {
+  content: "";
+}
+
+.yaglo-icon-caret-square-right:before {
+  content: "";
+}
+
+.yaglo-icon-caret-square-up:before {
+  content: "";
+}
+
+.yaglo-icon-caret-up:before {
+  content: "";
+}
+
+.yaglo-icon-cart-arrow-down:before {
+  content: "";
+}
+
+.yaglo-icon-cart-empty:before {
+  content: "";
+}
+
+.yaglo-icon-chat:before {
+  content: "";
+}
+
+.yaglo-icon-check-02:before {
+  content: "";
+}
+
+.yaglo-icon-check-circle:before {
+  content: "";
+}
+
+.yaglo-icon-check-double:before {
+  content: "";
+}
+
+.yaglo-icon-check-square:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-double-down:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-double-left:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-double-right:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-double-up:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-down:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-left:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-right:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-selector-vertical:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-square-down:before {
+  content: "";
+}
+
+.yaglo-icon-chevron-up:before {
+  content: "";
+}
+
+.yaglo-icon-close:before {
+  content: "";
+}
+
+.yaglo-icon-cloud-download-alt:before {
+  content: "";
+}
+
+.yaglo-icon-compare:before {
+  content: "";
+}
+
+.yaglo-icon-compress-arrows-alt:before {
+  content: "";
+}
+
+.yaglo-icon-credit-card:before {
+  content: "";
+}
+
+.yaglo-icon-dot-circle:before {
+  content: "";
+}
+
+.yaglo-icon-double-quotes:before {
+  content: "";
+}
+
+.yaglo-icon-double-quotes1:before {
+  content: "";
+}
+
+.yaglo-icon-edit:before {
+  content: "";
+}
+
+.yaglo-icon-email-01:before {
+  content: "";
+}
+
+.yaglo-icon-email-02:before {
+  content: "";
+}
+
+.yaglo-icon-envelope-1:before {
+  content: "";
+}
+
+.yaglo-icon-envelope:before {
+  content: "";
+}
+
+.yaglo-icon-equalizer-line:before {
+  content: "";
+}
+
+.yaglo-icon-expand-arrows-alt:before {
+  content: "";
+}
+
+.yaglo-icon-expand-arrows:before {
+  content: "";
+}
+
+.yaglo-icon-eye-dropper:before {
+  content: "";
+}
+
+.yaglo-icon-eye-evil:before {
+  content: "";
+}
+
+.yaglo-icon-eye-slash:before {
+  content: "";
+}
+
+.yaglo-icon-eye:before {
+  content: "";
+}
+
+.yaglo-icon-file-alt:before {
+  content: "";
+}
+
+.yaglo-icon-file-archive:before {
+  content: "";
+}
+
+.yaglo-icon-filter:before {
+  content: "";
+}
+
+.yaglo-icon-frown-open:before {
+  content: "";
+}
+
+.yaglo-icon-frown:before {
+  content: "";
+}
+
+.yaglo-icon-gift-card:before {
+  content: "";
+}
+
+.yaglo-icon-gift:before {
+  content: "";
+}
+
+.yaglo-icon-gifts:before {
+  content: "";
+}
+
+.yaglo-icon-home:before {
+  content: "";
+}
+
+.yaglo-icon-info-circle:before {
+  content: "";
+}
+
+.yaglo-icon-layout-grid:before {
+  content: "";
+}
+
+.yaglo-icon-layout-list:before {
+  content: "";
+}
+
+.yaglo-icon-location-arrow:before {
+  content: "";
+}
+
+.yaglo-icon-locationn-1:before {
+  content: "";
+}
+
+.yaglo-icon-locationn:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-alt-down:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-alt-left:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-alt-right:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-alt-up:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-down:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-left:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-right:before {
+  content: "";
+}
+
+.yaglo-icon-long-arrow-up:before {
+  content: "";
+}
+
+.yaglo-icon-meh-blank:before {
+  content: "";
+}
+
+.yaglo-icon-meh-rolling-eyes:before {
+  content: "";
+}
+
+.yaglo-icon-meh:before {
+  content: "";
+}
+
+.yaglo-icon-minus-circle:before {
+  content: "";
+}
+
+.yaglo-icon-minus:before {
+  content: "";
+}
+
+.yaglo-icon-money-check-alt:before {
+  content: "";
+}
+
+.yaglo-icon-phone:before {
+  content: "";
+}
+
+.yaglo-icon-pinterest-1:before {
+  content: "";
+}
+
+.yaglo-icon-plane-arrival:before {
+  content: "";
+}
+
+.yaglo-icon-play-fill:before {
+  content: "";
+}
+
+.yaglo-icon-plus-circle:before {
+  content: "";
+}
+
+.yaglo-icon-plus:before {
+  content: "";
+}
+
+.yaglo-icon-quickview:before {
+  content: "";
+}
+
+.yaglo-icon-rating:before {
+  content: "";
+}
+
+.yaglo-icon-repeat:before {
+  content: "";
+}
+
+.yaglo-icon-reply-line:before {
+  content: "";
+}
+
+.yaglo-icon-search-01:before {
+  content: "";
+}
+
+.yaglo-icon-search-plus:before {
+  content: "";
+}
+
+.yaglo-icon-share-all:before {
+  content: "";
+}
+
+.yaglo-icon-share:before {
+  content: "";
+}
+
+.yaglo-icon-shopping-bag:before {
+  content: "";
+}
+
+.yaglo-icon-shopping-basket:before {
+  content: "";
+}
+
+.yaglo-icon-shopping-cart:before {
+  content: "";
+}
+
+.yaglo-icon-sign-out-alt:before {
+  content: "";
+}
+
+.yaglo-icon-smile:before {
+  content: "";
+}
+
+.yaglo-icon-spinner-third:before {
+  content: "";
+}
+
+.yaglo-icon-spinner:before {
+  content: "";
+}
+
+.yaglo-icon-square-full:before {
+  content: "";
+}
+
+.yaglo-icon-star-exclamation:before {
+  content: "";
+}
+
+.yaglo-icon-star-half-alt:before {
+  content: "";
+}
+
+.yaglo-icon-star-half:before {
+  content: "";
+}
+
+.yaglo-icon-star:before {
+  content: "";
+}
+
+.yaglo-icon-stars:before {
+  content: "";
+}
+
+.yaglo-icon-sync-alt:before {
+  content: "";
+}
+
+.yaglo-icon-sync:before {
+  content: "";
+}
+
+.yaglo-icon-tachometer-alt:before {
+  content: "";
+}
+
+.yaglo-icon-times-circle:before {
+  content: "";
+}
+
+.yaglo-icon-times:before {
+  content: "";
+}
+
+.yaglo-icon-truck:before {
+  content: "";
+}
+
+.yaglo-icon-twiter01:before {
+  content: "";
+}
+
+.yaglo-icon-user-01:before {
+  content: "";
+}
+
+.yaglo-icon-user-02:before {
+  content: "";
+}
+
+.yaglo-icon-wishlist:before {
+  content: "";
+}
+
+.yaglo-icon-youtube-line:before {
+  content: "";
+}
+
+.yaglo-icon-500px:before {
+  content: "";
+}
+
+.yaglo-icon-accessible-icon:before {
+  content: "";
+}
+
+.yaglo-icon-accusoft:before {
+  content: "";
+}
+
+.yaglo-icon-acquisitions-incorporated:before {
+  content: "";
+}
+
+.yaglo-icon-adn:before {
+  content: "";
+}
+
+.yaglo-icon-adversal:before {
+  content: "";
+}
+
+.yaglo-icon-affiliatetheme:before {
+  content: "";
+}
+
+.yaglo-icon-airbnb:before {
+  content: "";
+}
+
+.yaglo-icon-algolia:before {
+  content: "";
+}
+
+.yaglo-icon-alipay:before {
+  content: "";
+}
+
+.yaglo-icon-amazon-pay:before {
+  content: "";
+}
+
+.yaglo-icon-amazon:before {
+  content: "";
+}
+
+.yaglo-icon-amilia:before {
+  content: "";
+}
+
+.yaglo-icon-android:before {
+  content: "";
+}
+
+.yaglo-icon-angellist:before {
+  content: "";
+}
+
+.yaglo-icon-angrycreative:before {
+  content: "";
+}
+
+.yaglo-icon-angular:before {
+  content: "";
+}
+
+.yaglo-icon-app-store-ios:before {
+  content: "";
+}
+
+.yaglo-icon-app-store:before {
+  content: "";
+}
+
+.yaglo-icon-apper:before {
+  content: "";
+}
+
+.yaglo-icon-apple-pay:before {
+  content: "";
+}
+
+.yaglo-icon-apple:before {
+  content: "";
+}
+
+.yaglo-icon-artstation:before {
+  content: "";
+}
+
+.yaglo-icon-asymmetrik:before {
+  content: "";
+}
+
+.yaglo-icon-atlassian:before {
+  content: "";
+}
+
+.yaglo-icon-audible:before {
+  content: "";
+}
+
+.yaglo-icon-autoprefixer:before {
+  content: "";
+}
+
+.yaglo-icon-avianex:before {
+  content: "";
+}
+
+.yaglo-icon-aviato:before {
+  content: "";
+}
+
+.yaglo-icon-aws:before {
+  content: "";
+}
+
+.yaglo-icon-bandcamp:before {
+  content: "";
+}
+
+.yaglo-icon-battle-net:before {
+  content: "";
+}
+
+.yaglo-icon-behance-square:before {
+  content: "";
+}
+
+.yaglo-icon-behance:before {
+  content: "";
+}
+
+.yaglo-icon-bimobject:before {
+  content: "";
+}
+
+.yaglo-icon-bitbucket:before {
+  content: "";
+}
+
+.yaglo-icon-bitcoin:before {
+  content: "";
+}
+
+.yaglo-icon-bity:before {
+  content: "";
+}
+
+.yaglo-icon-black-tie:before {
+  content: "";
+}
+
+.yaglo-icon-blackberry:before {
+  content: "";
+}
+
+.yaglo-icon-blogger-b:before {
+  content: "";
+}
+
+.yaglo-icon-blogger:before {
+  content: "";
+}
+
+.yaglo-icon-bluetooth-b:before {
+  content: "";
+}
+
+.yaglo-icon-bluetooth:before {
+  content: "";
+}
+
+.yaglo-icon-bootstrap:before {
+  content: "";
+}
+
+.yaglo-icon-btc:before {
+  content: "";
+}
+
+.yaglo-icon-buffer:before {
+  content: "";
+}
+
+.yaglo-icon-buromobelexperte:before {
+  content: "";
+}
+
+.yaglo-icon-buy-n-large:before {
+  content: "";
+}
+
+.yaglo-icon-buysellads:before {
+  content: "";
+}
+
+.yaglo-icon-canadian-maple-leaf:before {
+  content: "";
+}
+
+.yaglo-icon-cc-amazon-pay:before {
+  content: "";
+}
+
+.yaglo-icon-cc-amex:before {
+  content: "";
+}
+
+.yaglo-icon-cc-apple-pay:before {
+  content: "";
+}
+
+.yaglo-icon-cc-diners-club:before {
+  content: "";
+}
+
+.yaglo-icon-cc-discover:before {
+  content: "";
+}
+
+.yaglo-icon-cc-jcb:before {
+  content: "";
+}
+
+.yaglo-icon-cc-mastercard:before {
+  content: "";
+}
+
+.yaglo-icon-cc-paypal:before {
+  content: "";
+}
+
+.yaglo-icon-cc-stripe:before {
+  content: "";
+}
+
+.yaglo-icon-cc-visa:before {
+  content: "";
+}
+
+.yaglo-icon-centercode:before {
+  content: "";
+}
+
+.yaglo-icon-centos:before {
+  content: "";
+}
+
+.yaglo-icon-chrome:before {
+  content: "";
+}
+
+.yaglo-icon-chromecast:before {
+  content: "";
+}
+
+.yaglo-icon-cloudflare:before {
+  content: "";
+}
+
+.yaglo-icon-cloudscale:before {
+  content: "";
+}
+
+.yaglo-icon-cloudsmith:before {
+  content: "";
+}
+
+.yaglo-icon-cloudversify:before {
+  content: "";
+}
+
+.yaglo-icon-codepen:before {
+  content: "";
+}
+
+.yaglo-icon-codiepie:before {
+  content: "";
+}
+
+.yaglo-icon-confluence:before {
+  content: "";
+}
+
+.yaglo-icon-connectdevelop:before {
+  content: "";
+}
+
+.yaglo-icon-contao:before {
+  content: "";
+}
+
+.yaglo-icon-cotton-bureau:before {
+  content: "";
+}
+
+.yaglo-icon-cpanel:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-by:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-nc-eu:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-nc-jp:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-nc:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-nd:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-pd-alt:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-pd:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-remix:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-sa:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-sampling-plus:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-sampling:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-share:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons-zero:before {
+  content: "";
+}
+
+.yaglo-icon-creative-commons:before {
+  content: "";
+}
+
+.yaglo-icon-critical-role:before {
+  content: "";
+}
+
+.yaglo-icon-css3-alt:before {
+  content: "";
+}
+
+.yaglo-icon-css3:before {
+  content: "";
+}
+
+.yaglo-icon-cuttlefish:before {
+  content: "";
+}
+
+.yaglo-icon-d-and-d-beyond:before {
+  content: "";
+}
+
+.yaglo-icon-d-and-d:before {
+  content: "";
+}
+
+.yaglo-icon-dailymotion:before {
+  content: "";
+}
+
+.yaglo-icon-dashcube:before {
+  content: "";
+}
+
+.yaglo-icon-deezer:before {
+  content: "";
+}
+
+.yaglo-icon-delicious:before {
+  content: "";
+}
+
+.yaglo-icon-deploydog:before {
+  content: "";
+}
+
+.yaglo-icon-deskpro:before {
+  content: "";
+}
+
+.yaglo-icon-dev:before {
+  content: "";
+}
+
+.yaglo-icon-deviantart:before {
+  content: "";
+}
+
+.yaglo-icon-dhl:before {
+  content: "";
+}
+
+.yaglo-icon-diaspora:before {
+  content: "";
+}
+
+.yaglo-icon-digg:before {
+  content: "";
+}
+
+.yaglo-icon-digital-ocean:before {
+  content: "";
+}
+
+.yaglo-icon-discord:before {
+  content: "";
+}
+
+.yaglo-icon-discourse:before {
+  content: "";
+}
+
+.yaglo-icon-dochub:before {
+  content: "";
+}
+
+.yaglo-icon-docker:before {
+  content: "";
+}
+
+.yaglo-icon-draft2digital:before {
+  content: "";
+}
+
+.yaglo-icon-dribbble-square:before {
+  content: "";
+}
+
+.yaglo-icon-dribbble:before {
+  content: "";
+}
+
+.yaglo-icon-dropbox:before {
+  content: "";
+}
+
+.yaglo-icon-drupal:before {
+  content: "";
+}
+
+.yaglo-icon-dyalog:before {
+  content: "";
+}
+
+.yaglo-icon-earlybirds:before {
+  content: "";
+}
+
+.yaglo-icon-ebay:before {
+  content: "";
+}
+
+.yaglo-icon-edge-legacy:before {
+  content: "";
+}
+
+.yaglo-icon-edge:before {
+  content: "";
+}
+
+.yaglo-icon-elementor:before {
+  content: "";
+}
+
+.yaglo-icon-ello:before {
+  content: "";
+}
+
+.yaglo-icon-ember:before {
+  content: "";
+}
+
+.yaglo-icon-empire:before {
+  content: "";
+}
+
+.yaglo-icon-envira:before {
+  content: "";
+}
+
+.yaglo-icon-erlang:before {
+  content: "";
+}
+
+.yaglo-icon-ethereum:before {
+  content: "";
+}
+
+.yaglo-icon-etsy:before {
+  content: "";
+}
+
+.yaglo-icon-evernote:before {
+  content: "";
+}
+
+.yaglo-icon-expeditedssl:before {
+  content: "";
+}
+
+.yaglo-icon-facebook-f:before {
+  content: "";
+}
+
+.yaglo-icon-facebook-messenger:before {
+  content: "";
+}
+
+.yaglo-icon-facebook-square:before {
+  content: "";
+}
+
+.yaglo-icon-facebook:before {
+  content: "";
+}
+
+.yaglo-icon-fantasy-flight-games:before {
+  content: "";
+}
+
+.yaglo-icon-fedex:before {
+  content: "";
+}
+
+.yaglo-icon-fedora:before {
+  content: "";
+}
+
+.yaglo-icon-figma:before {
+  content: "";
+}
+
+.yaglo-icon-firefox-browser:before {
+  content: "";
+}
+
+.yaglo-icon-firefox:before {
+  content: "";
+}
+
+.yaglo-icon-first-order-alt:before {
+  content: "";
+}
+
+.yaglo-icon-first-order:before {
+  content: "";
+}
+
+.yaglo-icon-firstdraft:before {
+  content: "";
+}
+
+.yaglo-icon-flickr:before {
+  content: "";
+}
+
+.yaglo-icon-flipboard:before {
+  content: "";
+}
+
+.yaglo-icon-fly:before {
+  content: "";
+}
+
+.yaglo-icon-font-awesome:before {
+  content: "";
+}
+
+.yaglo-icon-fonticons-fi:before {
+  content: "";
+}
+
+.yaglo-icon-fonticons:before {
+  content: "";
+}
+
+.yaglo-icon-fort-awesome-alt:before {
+  content: "";
+}
+
+.yaglo-icon-fort-awesome:before {
+  content: "";
+}
+
+.yaglo-icon-forumbee:before {
+  content: "";
+}
+
+.yaglo-icon-foursquare:before {
+  content: "";
+}
+
+.yaglo-icon-free-code-camp:before {
+  content: "";
+}
+
+.yaglo-icon-freebsd:before {
+  content: "";
+}
+
+.yaglo-icon-fulcrum:before {
+  content: "";
+}
+
+.yaglo-icon-galactic-republic:before {
+  content: "";
+}
+
+.yaglo-icon-galactic-senate:before {
+  content: "";
+}
+
+.yaglo-icon-get-pocket:before {
+  content: "";
+}
+
+.yaglo-icon-gg-circle:before {
+  content: "";
+}
+
+.yaglo-icon-gg:before {
+  content: "";
+}
+
+.yaglo-icon-git-alt:before {
+  content: "";
+}
+
+.yaglo-icon-git-square:before {
+  content: "";
+}
+
+.yaglo-icon-git:before {
+  content: "";
+}
+
+.yaglo-icon-github-alt:before {
+  content: "";
+}
+
+.yaglo-icon-github-square:before {
+  content: "";
+}
+
+.yaglo-icon-github:before {
+  content: "";
+}
+
+.yaglo-icon-gitkraken:before {
+  content: "";
+}
+
+.yaglo-icon-gitlab:before {
+  content: "";
+}
+
+.yaglo-icon-gitter:before {
+  content: "";
+}
+
+.yaglo-icon-glide-g:before {
+  content: "";
+}
+
+.yaglo-icon-glide:before {
+  content: "";
+}
+
+.yaglo-icon-gofore:before {
+  content: "";
+}
+
+.yaglo-icon-goodreads-g:before {
+  content: "";
+}
+
+.yaglo-icon-goodreads:before {
+  content: "";
+}
+
+.yaglo-icon-google-drive:before {
+  content: "";
+}
+
+.yaglo-icon-google-pay:before {
+  content: "";
+}
+
+.yaglo-icon-google-play:before {
+  content: "";
+}
+
+.yaglo-icon-google-plus-g:before {
+  content: "";
+}
+
+.yaglo-icon-google-plus-square:before {
+  content: "";
+}
+
+.yaglo-icon-google-plus:before {
+  content: "";
+}
+
+.yaglo-icon-google-wallet:before {
+  content: "";
+}
+
+.yaglo-icon-google:before {
+  content: "";
+}
+
+.yaglo-icon-gratipay:before {
+  content: "";
+}
+
+.yaglo-icon-grav:before {
+  content: "";
+}
+
+.yaglo-icon-gripfire:before {
+  content: "";
+}
+
+.yaglo-icon-grunt:before {
+  content: "";
+}
+
+.yaglo-icon-guilded:before {
+  content: "";
+}
+
+.yaglo-icon-gulp:before {
+  content: "";
+}
+
+.yaglo-icon-hacker-news-square:before {
+  content: "";
+}
+
+.yaglo-icon-hacker-news:before {
+  content: "";
+}
+
+.yaglo-icon-hackerrank:before {
+  content: "";
+}
+
+.yaglo-icon-hips:before {
+  content: "";
+}
+
+.yaglo-icon-hire-a-helper:before {
+  content: "";
+}
+
+.yaglo-icon-hive:before {
+  content: "";
+}
+
+.yaglo-icon-hooli:before {
+  content: "";
+}
+
+.yaglo-icon-hornbill:before {
+  content: "";
+}
+
+.yaglo-icon-hotjar:before {
+  content: "";
+}
+
+.yaglo-icon-houzz:before {
+  content: "";
+}
+
+.yaglo-icon-html5:before {
+  content: "";
+}
+
+.yaglo-icon-hubspot:before {
+  content: "";
+}
+
+.yaglo-icon-ideal:before {
+  content: "";
+}
+
+.yaglo-icon-imdb:before {
+  content: "";
+}
+
+.yaglo-icon-innosoft:before {
+  content: "";
+}
+
+.yaglo-icon-instagram-square:before {
+  content: "";
+}
+
+.yaglo-icon-instagram:before {
+  content: "";
+}
+
+.yaglo-icon-instalod:before {
+  content: "";
+}
+
+.yaglo-icon-intercom:before {
+  content: "";
+}
+
+.yaglo-icon-internet-explorer:before {
+  content: "";
+}
+
+.yaglo-icon-invision:before {
+  content: "";
+}
+
+.yaglo-icon-ioxhost:before {
+  content: "";
+}
+
+.yaglo-icon-itch-io:before {
+  content: "";
+}
+
+.yaglo-icon-itunes-note:before {
+  content: "";
+}
+
+.yaglo-icon-itunes:before {
+  content: "";
+}
+
+.yaglo-icon-java:before {
+  content: "";
+}
+
+.yaglo-icon-jedi-order:before {
+  content: "";
+}
+
+.yaglo-icon-jenkins:before {
+  content: "";
+}
+
+.yaglo-icon-jira:before {
+  content: "";
+}
+
+.yaglo-icon-joget:before {
+  content: "";
+}
+
+.yaglo-icon-joomla:before {
+  content: "";
+}
+
+.yaglo-icon-js-square:before {
+  content: "";
+}
+
+.yaglo-icon-js:before {
+  content: "";
+}
+
+.yaglo-icon-jsfiddle:before {
+  content: "";
+}
+
+.yaglo-icon-kaggle:before {
+  content: "";
+}
+
+.yaglo-icon-keybase:before {
+  content: "";
+}
+
+.yaglo-icon-keycdn:before {
+  content: "";
+}
+
+.yaglo-icon-kickstarter-k:before {
+  content: "";
+}
+
+.yaglo-icon-kickstarter:before {
+  content: "";
+}
+
+.yaglo-icon-korvue:before {
+  content: "";
+}
+
+.yaglo-icon-laravel:before {
+  content: "";
+}
+
+.yaglo-icon-lastfm-square:before {
+  content: "";
+}
+
+.yaglo-icon-lastfm:before {
+  content: "";
+}
+
+.yaglo-icon-leanpub:before {
+  content: "";
+}
+
+.yaglo-icon-less:before {
+  content: "";
+}
+
+.yaglo-icon-line:before {
+  content: "";
+}
+
+.yaglo-icon-linkedin-in:before {
+  content: "";
+}
+
+.yaglo-icon-linkedin:before {
+  content: "";
+}
+
+.yaglo-icon-linode:before {
+  content: "";
+}
+
+.yaglo-icon-linux:before {
+  content: "";
+}
+
+.yaglo-icon-lyft:before {
+  content: "";
+}
+
+.yaglo-icon-magento:before {
+  content: "";
+}
+
+.yaglo-icon-mailchimp:before {
+  content: "";
+}
+
+.yaglo-icon-mandalorian:before {
+  content: "";
+}
+
+.yaglo-icon-markdown:before {
+  content: "";
+}
+
+.yaglo-icon-mastodon:before {
+  content: "";
+}
+
+.yaglo-icon-maxcdn:before {
+  content: "";
+}
+
+.yaglo-icon-mdb:before {
+  content: "";
+}
+
+.yaglo-icon-medapps:before {
+  content: "";
+}
+
+.yaglo-icon-medium:before {
+  content: "";
+}
+
+.yaglo-icon-medrt:before {
+  content: "";
+}
+
+.yaglo-icon-meetup:before {
+  content: "";
+}
+
+.yaglo-icon-megaport:before {
+  content: "";
+}
+
+.yaglo-icon-mendeley:before {
+  content: "";
+}
+
+.yaglo-icon-microblog:before {
+  content: "";
+}
+
+.yaglo-icon-microsoft:before {
+  content: "";
+}
+
+.yaglo-icon-mix:before {
+  content: "";
+}
+
+.yaglo-icon-mixcloud:before {
+  content: "";
+}
+
+.yaglo-icon-mixer:before {
+  content: "";
+}
+
+.yaglo-icon-mizuni:before {
+  content: "";
+}
+
+.yaglo-icon-modx:before {
+  content: "";
+}
+
+.yaglo-icon-monero:before {
+  content: "";
+}
+
+.yaglo-icon-napster:before {
+  content: "";
+}
+
+.yaglo-icon-neos:before {
+  content: "";
+}
+
+.yaglo-icon-nimblr:before {
+  content: "";
+}
+
+.yaglo-icon-node-js:before {
+  content: "";
+}
+
+.yaglo-icon-node:before {
+  content: "";
+}
+
+.yaglo-icon-npm:before {
+  content: "";
+}
+
+.yaglo-icon-ns8:before {
+  content: "";
+}
+
+.yaglo-icon-nutritionix:before {
+  content: "";
+}
+
+.yaglo-icon-octopus-deploy:before {
+  content: "";
+}
+
+.yaglo-icon-odnoklassniki-square:before {
+  content: "";
+}
+
+.yaglo-icon-odnoklassniki:before {
+  content: "";
+}
+
+.yaglo-icon-old-republic:before {
+  content: "";
+}
+
+.yaglo-icon-opencart:before {
+  content: "";
+}
+
+.yaglo-icon-openid:before {
+  content: "";
+}
+
+.yaglo-icon-opera:before {
+  content: "";
+}
+
+.yaglo-icon-optin-monster:before {
+  content: "";
+}
+
+.yaglo-icon-orcid:before {
+  content: "";
+}
+
+.yaglo-icon-osi:before {
+  content: "";
+}
+
+.yaglo-icon-page4:before {
+  content: "";
+}
+
+.yaglo-icon-pagelines:before {
+  content: "";
+}
+
+.yaglo-icon-palfed:before {
+  content: "";
+}
+
+.yaglo-icon-patreon:before {
+  content: "";
+}
+
+.yaglo-icon-paypal:before {
+  content: "";
+}
+
+.yaglo-icon-penny-arcade:before {
+  content: "";
+}
+
+.yaglo-icon-perbyte:before {
+  content: "";
+}
+
+.yaglo-icon-periscope:before {
+  content: "";
+}
+
+.yaglo-icon-phabricator:before {
+  content: "";
+}
+
+.yaglo-icon-phoenix-framework:before {
+  content: "";
+}
+
+.yaglo-icon-phoenix-squadron:before {
+  content: "";
+}
+
+.yaglo-icon-php:before {
+  content: "";
+}
+
+.yaglo-icon-pied-piper-alt:before {
+  content: "";
+}
+
+.yaglo-icon-pied-piper-hat:before {
+  content: "";
+}
+
+.yaglo-icon-pied-piper-pp:before {
+  content: "";
+}
+
+.yaglo-icon-pied-piper-square:before {
+  content: "";
+}
+
+.yaglo-icon-pied-piper:before {
+  content: "";
+}
+
+.yaglo-icon-pinterest-p:before {
+  content: "";
+}
+
+.yaglo-icon-pinterest-square:before {
+  content: "";
+}
+
+.yaglo-icon-pinterest:before {
+  content: "";
+}
+
+.yaglo-icon-playstation:before {
+  content: "";
+}
+
+.yaglo-icon-product-hunt:before {
+  content: "";
+}
+
+.yaglo-icon-pushed:before {
+  content: "";
+}
+
+.yaglo-icon-python:before {
+  content: "";
+}
+
+.yaglo-icon-qq:before {
+  content: "";
+}
+
+.yaglo-icon-quinscape:before {
+  content: "";
+}
+
+.yaglo-icon-quora:before {
+  content: "";
+}
+
+.yaglo-icon-r-project:before {
+  content: "";
+}
+
+.yaglo-icon-raspberry-pi:before {
+  content: "";
+}
+
+.yaglo-icon-ravelry:before {
+  content: "";
+}
+
+.yaglo-icon-react:before {
+  content: "";
+}
+
+.yaglo-icon-reacteurope:before {
+  content: "";
+}
+
+.yaglo-icon-readme:before {
+  content: "";
+}
+
+.yaglo-icon-rebel:before {
+  content: "";
+}
+
+.yaglo-icon-red-river:before {
+  content: "";
+}
+
+.yaglo-icon-reddit-alien:before {
+  content: "";
+}
+
+.yaglo-icon-reddit-square:before {
+  content: "";
+}
+
+.yaglo-icon-reddit:before {
+  content: "";
+}
+
+.yaglo-icon-redhat:before {
+  content: "";
+}
+
+.yaglo-icon-renren:before {
+  content: "";
+}
+
+.yaglo-icon-replyd:before {
+  content: "";
+}
+
+.yaglo-icon-researchgate:before {
+  content: "";
+}
+
+.yaglo-icon-resolving:before {
+  content: "";
+}
+
+.yaglo-icon-rev:before {
+  content: "";
+}
+
+.yaglo-icon-rocketchat:before {
+  content: "";
+}
+
+.yaglo-icon-rockrms:before {
+  content: "";
+}
+
+.yaglo-icon-rust:before {
+  content: "";
+}
+
+.yaglo-icon-safari:before {
+  content: "";
+}
+
+.yaglo-icon-salesforce:before {
+  content: "";
+}
+
+.yaglo-icon-sass:before {
+  content: "";
+}
+
+.yaglo-icon-schlix:before {
+  content: "";
+}
+
+.yaglo-icon-scribd:before {
+  content: "";
+}
+
+.yaglo-icon-searchengin:before {
+  content: "";
+}
+
+.yaglo-icon-sellcast:before {
+  content: "";
+}
+
+.yaglo-icon-sellsy:before {
+  content: "";
+}
+
+.yaglo-icon-servicestack:before {
+  content: "";
+}
+
+.yaglo-icon-shirtsinbulk:before {
+  content: "";
+}
+
+.yaglo-icon-shopify:before {
+  content: "";
+}
+
+.yaglo-icon-shopware:before {
+  content: "";
+}
+
+.yaglo-icon-simplybuilt:before {
+  content: "";
+}
+
+.yaglo-icon-sistrix:before {
+  content: "";
+}
+
+.yaglo-icon-sith:before {
+  content: "";
+}
+
+.yaglo-icon-sketch:before {
+  content: "";
+}
+
+.yaglo-icon-skyatlas:before {
+  content: "";
+}
+
+.yaglo-icon-skype:before {
+  content: "";
+}
+
+.yaglo-icon-slack:before {
+  content: "";
+}
+
+.yaglo-icon-slideshare:before {
+  content: "";
+}
+
+.yaglo-icon-snapchat-square:before {
+  content: "";
+}
+
+.yaglo-icon-snapchat:before {
+  content: "";
+}
+
+.yaglo-icon-soundcloud:before {
+  content: "";
+}
+
+.yaglo-icon-sourcetree:before {
+  content: "";
+}
+
+.yaglo-icon-speakap:before {
+  content: "";
+}
+
+.yaglo-icon-speaker-deck:before {
+  content: "";
+}
+
+.yaglo-icon-spotify:before {
+  content: "";
+}
+
+.yaglo-icon-square-font-awesome-stroke:before {
+  content: "";
+}
+
+.yaglo-icon-square-font-awesome:before {
+  content: "";
+}
+
+.yaglo-icon-squarespace:before {
+  content: "";
+}
+
+.yaglo-icon-stack-exchange:before {
+  content: "";
+}
+
+.yaglo-icon-stack-overflow:before {
+  content: "";
+}
+
+.yaglo-icon-stackpath:before {
+  content: "";
+}
+
+.yaglo-icon-staylinked:before {
+  content: "";
+}
+
+.yaglo-icon-steam-square:before {
+  content: "";
+}
+
+.yaglo-icon-steam-symbol:before {
+  content: "";
+}
+
+.yaglo-icon-steam:before {
+  content: "";
+}
+
+.yaglo-icon-sticker-mule:before {
+  content: "";
+}
+
+.yaglo-icon-strava:before {
+  content: "";
+}
+
+.yaglo-icon-stripe-s:before {
+  content: "";
+}
+
+.yaglo-icon-stripe:before {
+  content: "";
+}
+
+.yaglo-icon-studiovinari:before {
+  content: "";
+}
+
+.yaglo-icon-stumbleupon-circle:before {
+  content: "";
+}
+
+.yaglo-icon-stumbleupon:before {
+  content: "";
+}
+
+.yaglo-icon-superpowers:before {
+  content: "";
+}
+
+.yaglo-icon-supple:before {
+  content: "";
+}
+
+.yaglo-icon-suse:before {
+  content: "";
+}
+
+.yaglo-icon-swift:before {
+  content: "";
+}
+
+.yaglo-icon-symfony:before {
+  content: "";
+}
+
+.yaglo-icon-teamspeak:before {
+  content: "";
+}
+
+.yaglo-icon-telegram:before {
+  content: "";
+}
+
+.yaglo-icon-tencent-weibo:before {
+  content: "";
+}
+
+.yaglo-icon-the-red-yeti:before {
+  content: "";
+}
+
+.yaglo-icon-themeco:before {
+  content: "";
+}
+
+.yaglo-icon-themeisle:before {
+  content: "";
+}
+
+.yaglo-icon-think-peaks:before {
+  content: "";
+}
+
+.yaglo-icon-tiktok:before {
+  content: "";
+}
+
+.yaglo-icon-trade-federation:before {
+  content: "";
+}
+
+.yaglo-icon-trello:before {
+  content: "";
+}
+
+.yaglo-icon-tripadvisor:before {
+  content: "";
+}
+
+.yaglo-icon-tumblr-square:before {
+  content: "";
+}
+
+.yaglo-icon-tumblr:before {
+  content: "";
+}
+
+.yaglo-icon-twitch:before {
+  content: "";
+}
+
+.yaglo-icon-twitter-square:before {
+  content: "";
+}
+
+.yaglo-icon-twitter:before {
+  content: "";
+}
+
+.yaglo-icon-typo3:before {
+  content: "";
+}
+
+.yaglo-icon-uber:before {
+  content: "";
+}
+
+.yaglo-icon-ubuntu:before {
+  content: "";
+}
+
+.yaglo-icon-uikit:before {
+  content: "";
+}
+
+.yaglo-icon-umbraco:before {
+  content: "";
+}
+
+.yaglo-icon-uncharted:before {
+  content: "";
+}
+
+.yaglo-icon-uniregistry:before {
+  content: "";
+}
+
+.yaglo-icon-unity:before {
+  content: "";
+}
+
+.yaglo-icon-unsplash:before {
+  content: "";
+}
+
+.yaglo-icon-untappd:before {
+  content: "";
+}
+
+.yaglo-icon-ups:before {
+  content: "";
+}
+
+.yaglo-icon-usb:before {
+  content: "";
+}
+
+.yaglo-icon-usps:before {
+  content: "";
+}
+
+.yaglo-icon-ussunnah:before {
+  content: "";
+}
+
+.yaglo-icon-vaadin:before {
+  content: "";
+}
+
+.yaglo-icon-viacoin:before {
+  content: "";
+}
+
+.yaglo-icon-viadeo-square:before {
+  content: "";
+}
+
+.yaglo-icon-viadeo:before {
+  content: "";
+}
+
+.yaglo-icon-viber:before {
+  content: "";
+}
+
+.yaglo-icon-vimeo-square:before {
+  content: "";
+}
+
+.yaglo-icon-vimeo-v:before {
+  content: "";
+}
+
+.yaglo-icon-vimeo:before {
+  content: "";
+}
+
+.yaglo-icon-vine:before {
+  content: "";
+}
+
+.yaglo-icon-vk:before {
+  content: "";
+}
+
+.yaglo-icon-vnv:before {
+  content: "";
+}
+
+.yaglo-icon-vuejs:before {
+  content: "";
+}
+
+.yaglo-icon-watchman-monitoring:before {
+  content: "";
+}
+
+.yaglo-icon-waze:before {
+  content: "";
+}
+
+.yaglo-icon-weebly:before {
+  content: "";
+}
+
+.yaglo-icon-weibo:before {
+  content: "";
+}
+
+.yaglo-icon-weixin:before {
+  content: "";
+}
+
+.yaglo-icon-whatsapp-square:before {
+  content: "";
+}
+
+.yaglo-icon-whatsapp:before {
+  content: "";
+}
+
+.yaglo-icon-whmcs:before {
+  content: "";
+}
+
+.yaglo-icon-wikipedia-w:before {
+  content: "";
+}
+
+.yaglo-icon-windows:before {
+  content: "";
+}
+
+.yaglo-icon-wix:before {
+  content: "";
+}
+
+.yaglo-icon-wizards-of-the-coast:before {
+  content: "";
+}
+
+.yaglo-icon-wodu:before {
+  content: "";
+}
+
+.yaglo-icon-wolf-pack-battalion:before {
+  content: "";
+}
+
+.yaglo-icon-wordpress-simple:before {
+  content: "";
+}
+
+.yaglo-icon-wordpress:before {
+  content: "";
+}
+
+.yaglo-icon-wpbeginner:before {
+  content: "";
+}
+
+.yaglo-icon-wpexplorer:before {
+  content: "";
+}
+
+.yaglo-icon-wpforms:before {
+  content: "";
+}
+
+.yaglo-icon-wpressr:before {
+  content: "";
+}
+
+.yaglo-icon-xbox:before {
+  content: "";
+}
+
+.yaglo-icon-xing-square:before {
+  content: "";
+}
+
+.yaglo-icon-xing:before {
+  content: "";
+}
+
+.yaglo-icon-y-combinator:before {
+  content: "";
+}
+
+.yaglo-icon-yahoo:before {
+  content: "";
+}
+
+.yaglo-icon-yammer:before {
+  content: "";
+}
+
+.yaglo-icon-yandex-international:before {
+  content: "";
+}
+
+.yaglo-icon-yandex:before {
+  content: "";
+}
+
+.yaglo-icon-yarn:before {
+  content: "";
+}
+
+.yaglo-icon-yelp:before {
+  content: "";
+}
+
+.yaglo-icon-yoast:before {
+  content: "";
+}
+
+.yaglo-icon-youtube-square:before {
+  content: "";
+}
+
+.yaglo-icon-youtube:before {
+  content: "";
+}
+
+.yaglo-icon-zhihu:before {
+  content: "";
+}
+
+/*# sourceMappingURL=icons.css.map */

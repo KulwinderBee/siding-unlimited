@@ -1,0 +1,124 @@
+{
+    "system_colors": [
+        {
+            "_id": "primary",
+            "title": "Primary",
+            "color": "#FF782B"
+        },
+        {
+            "_id": "secondary",
+            "title": "Secondary(Heading)",
+            "color": "#3D422F"
+        },
+        {
+            "_id": "tertiary",
+            "title": "Tertiary",
+            "color": "#EBE3FF"
+        },
+        {
+            "_id": "text",
+            "title": "Text",
+            "color": "#555555"
+        },
+        {
+            "_id": "accent",
+            "title": "Accent",
+            "color": "#FF782B"
+        },
+        {
+            "_id": "border",
+            "title": "Border",
+            "color": "#E5E5E5"
+        },
+        {
+            "_id": "lighter",
+            "title": "Lighter",
+            "color": "#808080"
+        },
+        {
+            "_id": "dark",
+            "title": "Dark",
+            "color": "#000000"
+        },
+        {
+            "_id": "highlight",
+            "title": "Highlight",
+            "color": "#F2277E"
+        }
+    ],
+    "custom_colors": [],
+    "system_typography": [
+        {
+            "_id": "primary",
+            "title": "Primary",
+            "typography_typography": "custom",
+            "typography_font_family": "Wix Madefor Text",
+            "typography_font_weight": "600"
+        },
+        {
+            "_id": "secondary",
+            "title": "Secondary(Heading)",
+            "typography_typography": "custom",
+            "typography_font_family": "Tenor Sans",
+            "typography_font_weight": "400",
+            "typography_letter_spacing": {
+                "unit": "px",
+                "size": -1,
+                "sizes": []
+            }
+        },
+        {
+            "_id": "tertiary",
+            "title": "Tertiary",
+            "typography_typography": "custom",
+            "typography_font_family": "Wix Madefor Text",
+            "typography_font_weight": "500"
+        },
+        {
+            "_id": "text",
+            "title": "Text",
+            "typography_typography": "custom",
+            "typography_font_family": "Wix Madefor Text",
+            "typography_font_weight": "400"
+        },
+        {
+            "_id": "accent",
+            "title": "Accent",
+            "typography_typography": "custom",
+            "typography_font_family": "Wix Madefor Text",
+            "typography_font_weight": "700"
+        }
+    ],
+    "custom_typography": [],
+    "default_generic_fonts": "Sans-serif",
+    "site_name": "Yaglo",
+    "site_description": "Yoga Studio WordPress Theme",
+    "page_title_selector": "h1.entry-title",
+    "activeItemIndex": 1,
+    "active_breakpoints": [
+        "viewport_mobile",
+        "viewport_mobile_extra",
+        "viewport_tablet",
+        "viewport_tablet_extra",
+        "viewport_laptop"
+    ],
+    "viewport_md": 768,
+    "viewport_lg": 1025,
+    "container_width": {
+        "unit": "px",
+        "size": 1290,
+        "sizes": []
+    },
+    "space_between_widgets": {
+        "column": "20",
+        "row": "20",
+        "isLinked": true,
+        "unit": "px",
+        "size": 0,
+        "sizes": []
+    },
+    "body_background_background": "classic",
+    "body_background_color": "#fff",
+    "typography_enable_styleguide_preview": "yes",
+    "viewport_laptop": 1440
+}
